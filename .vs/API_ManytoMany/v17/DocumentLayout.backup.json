@@ -1,0 +1,365 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany.infrastructure\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|solutionrelative:api_manytomany.infrastructure\\userrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|solutionrelative:api_manytomany\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|solutionrelative:api_manytomany\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany.infrastructure\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|solutionrelative:api_manytomany.infrastructure\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B6F6DC8-D1E9-4091-BEBF-CF8CDD16F6EB}|API_ManytoMany.Application\\API_ManytoMany.Application.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany.application\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B6F6DC8-D1E9-4091-BEBF-CF8CDD16F6EB}|API_ManytoMany.Application\\API_ManytoMany.Application.csproj|solutionrelative:api_manytomany.application\\iuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D43E68E4-F885-40F9-A725-5E38A9F81835}|API_ManytoManySln.Domain\\API_ManytoMany.Domain.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomanysln.domain\\userpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D43E68E4-F885-40F9-A725-5E38A9F81835}|API_ManytoManySln.Domain\\API_ManytoMany.Domain.csproj|solutionrelative:api_manytomanysln.domain\\userpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B6F6DC8-D1E9-4091-BEBF-CF8CDD16F6EB}|API_ManytoMany.Application\\API_ManytoMany.Application.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany.application\\api_manytomany.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8B6F6DC8-D1E9-4091-BEBF-CF8CDD16F6EB}|API_ManytoMany.Application\\API_ManytoMany.Application.csproj|solutionrelative:api_manytomany.application\\api_manytomany.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D43E68E4-F885-40F9-A725-5E38A9F81835}|API_ManytoManySln.Domain\\API_ManytoMany.Domain.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomanysln.domain\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D43E68E4-F885-40F9-A725-5E38A9F81835}|API_ManytoManySln.Domain\\API_ManytoMany.Domain.csproj|solutionrelative:api_manytomanysln.domain\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B6F6DC8-D1E9-4091-BEBF-CF8CDD16F6EB}|API_ManytoMany.Application\\API_ManytoMany.Application.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany.application\\iuserpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B6F6DC8-D1E9-4091-BEBF-CF8CDD16F6EB}|API_ManytoMany.Application\\API_ManytoMany.Application.csproj|solutionrelative:api_manytomany.application\\iuserpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|solutionrelative:api_manytomany\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C765CE-82F7-49B2-BF00-BFB300EE7911}|API_ManytoManySln.Data\\API_ManytoMany.Data.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomanysln.data\\userpostcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C765CE-82F7-49B2-BF00-BFB300EE7911}|API_ManytoManySln.Data\\API_ManytoMany.Data.csproj|solutionrelative:api_manytomanysln.data\\userpostcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|solutionrelative:api_manytomany\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany.infrastructure\\postrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|solutionrelative:api_manytomany.infrastructure\\postrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany.infrastructure\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|solutionrelative:api_manytomany.infrastructure\\postservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany.infrastructure\\api_manytomany.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A134644D-9BE4-4CD9-B4D5-C687007C8CA5}|API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj|solutionrelative:api_manytomany.infrastructure\\api_manytomany.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C765CE-82F7-49B2-BF00-BFB300EE7911}|API_ManytoManySln.Data\\API_ManytoMany.Data.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomanysln.data\\migrations\\20250926054508_updateinuserpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C765CE-82F7-49B2-BF00-BFB300EE7911}|API_ManytoManySln.Data\\API_ManytoMany.Data.csproj|solutionrelative:api_manytomanysln.data\\migrations\\20250926054508_updateinuserpost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D43E68E4-F885-40F9-A725-5E38A9F81835}|API_ManytoManySln.Domain\\API_ManytoMany.Domain.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomanysln.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D43E68E4-F885-40F9-A725-5E38A9F81835}|API_ManytoManySln.Domain\\API_ManytoMany.Domain.csproj|solutionrelative:api_manytomanysln.domain\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomany\\api_manytomany.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DC4975C1-52CA-4C46-88D4-AC3592217A0E}|API_ManytoMany\\API_ManytoMany.csproj|solutionrelative:api_manytomany\\api_manytomany.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C765CE-82F7-49B2-BF00-BFB300EE7911}|API_ManytoManySln.Data\\API_ManytoMany.Data.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomanysln.data\\api_manytomany.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{29C765CE-82F7-49B2-BF00-BFB300EE7911}|API_ManytoManySln.Data\\API_ManytoMany.Data.csproj|solutionrelative:api_manytomanysln.data\\api_manytomany.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C765CE-82F7-49B2-BF00-BFB300EE7911}|API_ManytoManySln.Data\\API_ManytoMany.Data.csproj|c:\\users\\bimmy\\source\\repos\\api_manytomany\\api_manytomanysln.data\\migrations\\20250925055117_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C765CE-82F7-49B2-BF00-BFB300EE7911}|API_ManytoManySln.Data\\API_ManytoMany.Data.csproj|solutionrelative:api_manytomanysln.data\\migrations\\20250925055117_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IUser.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Application\\IUser.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany.Application\\IUser.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Application\\IUser.cs",
+              "RelativeToolTip": "API_ManytoMany.Application\\IUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:48:13.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserPost.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Application\\IUserPost.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany.Application\\IUserPost.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Application\\IUserPost.cs",
+              "RelativeToolTip": "API_ManytoMany.Application\\IUserPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:03:34.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\UserService.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany.Infrastructure\\UserService.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\UserService.cs",
+              "RelativeToolTip": "API_ManytoMany.Infrastructure\\UserService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAzwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:23:46.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PostRepo.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\PostRepo.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany.Infrastructure\\PostRepo.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\PostRepo.cs",
+              "RelativeToolTip": "API_ManytoMany.Infrastructure\\PostRepo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABQAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:16:42.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserPost.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Domain\\UserPost.cs",
+              "RelativeDocumentMoniker": "API_ManytoManySln.Domain\\UserPost.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Domain\\UserPost.cs",
+              "RelativeToolTip": "API_ManytoManySln.Domain\\UserPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:12:44.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRepo.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\UserRepo.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany.Infrastructure\\UserRepo.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\UserRepo.cs",
+              "RelativeToolTip": "API_ManytoMany.Infrastructure\\UserRepo.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowEwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:05:09.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\Controllers\\UserController.cs",
+              "RelativeToolTip": "API_ManytoMany\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:38:34.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\Program.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany\\Program.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\Program.cs",
+              "RelativeToolTip": "API_ManytoMany\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:45:56.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "API_ManytoMany.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Application\\API_ManytoMany.Application.csproj",
+              "RelativeDocumentMoniker": "API_ManytoMany.Application\\API_ManytoMany.Application.csproj",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Application\\API_ManytoMany.Application.csproj",
+              "RelativeToolTip": "API_ManytoMany.Application\\API_ManytoMany.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T10:44:42.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UserPostContext.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Data\\UserPostContext.cs",
+              "RelativeDocumentMoniker": "API_ManytoManySln.Data\\UserPostContext.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Data\\UserPostContext.cs",
+              "RelativeToolTip": "API_ManytoManySln.Data\\UserPostContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:09:22.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Domain\\Post.cs",
+              "RelativeDocumentMoniker": "API_ManytoManySln.Domain\\Post.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Domain\\Post.cs",
+              "RelativeToolTip": "API_ManytoManySln.Domain\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:10:36.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\appsettings.json",
+              "RelativeDocumentMoniker": "API_ManytoMany\\appsettings.json",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\appsettings.json",
+              "RelativeToolTip": "API_ManytoMany\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-25T12:47:49.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PostService.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\PostService.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany.Infrastructure\\PostService.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\PostService.cs",
+              "RelativeToolTip": "API_ManytoMany.Infrastructure\\PostService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:24:21.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "API_ManytoMany\\Controllers\\PostController.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\Controllers\\PostController.cs",
+              "RelativeToolTip": "API_ManytoMany\\Controllers\\PostController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAQwCEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:27:07.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "API_ManytoMany.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj",
+              "RelativeToolTip": "API_ManytoMany.Infrastructure\\API_ManytoMany.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T12:10:27.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Domain\\User.cs",
+              "RelativeDocumentMoniker": "API_ManytoManySln.Domain\\User.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Domain\\User.cs",
+              "RelativeToolTip": "API_ManytoManySln.Domain\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T04:32:01.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250926054508_UpdateinUserPost.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Data\\Migrations\\20250926054508_UpdateinUserPost.cs",
+              "RelativeDocumentMoniker": "API_ManytoManySln.Data\\Migrations\\20250926054508_UpdateinUserPost.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Data\\Migrations\\20250926054508_UpdateinUserPost.cs",
+              "RelativeToolTip": "API_ManytoManySln.Data\\Migrations\\20250926054508_UpdateinUserPost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:45:08.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "API_ManytoMany.csproj",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\API_ManytoMany.csproj",
+              "RelativeDocumentMoniker": "API_ManytoMany\\API_ManytoMany.csproj",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoMany\\API_ManytoMany.csproj",
+              "RelativeToolTip": "API_ManytoMany\\API_ManytoMany.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T05:47:22.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "API_ManytoMany.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Data\\API_ManytoMany.Data.csproj",
+              "RelativeDocumentMoniker": "API_ManytoManySln.Data\\API_ManytoMany.Data.csproj",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Data\\API_ManytoMany.Data.csproj",
+              "RelativeToolTip": "API_ManytoManySln.Data\\API_ManytoMany.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T05:13:06.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250925055117_init.cs",
+              "DocumentMoniker": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Data\\Migrations\\20250925055117_init.cs",
+              "RelativeDocumentMoniker": "API_ManytoManySln.Data\\Migrations\\20250925055117_init.cs",
+              "ToolTip": "C:\\Users\\bimmy\\source\\repos\\API_ManytoMany\\API_ManytoManySln.Data\\Migrations\\20250925055117_init.cs",
+              "RelativeToolTip": "API_ManytoManySln.Data\\Migrations\\20250925055117_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T05:51:18.102Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

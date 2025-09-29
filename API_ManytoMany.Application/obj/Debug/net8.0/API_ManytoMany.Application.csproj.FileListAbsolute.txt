@@ -1,0 +1,15 @@
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\bin\Debug\net8.0\API_ManytoMany.Application.deps.json
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\bin\Debug\net8.0\API_ManytoMany.Application.dll
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\bin\Debug\net8.0\API_ManytoMany.Application.pdb
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\API_ManytoMany.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\API_ManytoMany.Application.AssemblyInfoInputs.cache
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\API_ManytoMany.Application.AssemblyInfo.cs
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\API_ManytoMany.Application.csproj.CoreCompileInputs.cache
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\API_ManytoMany.Application.dll
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\refint\API_ManytoMany.Application.dll
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\API_ManytoMany.Application.pdb
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\ref\API_ManytoMany.Application.dll
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\bin\Debug\net8.0\API_ManytoMany.Domain.dll
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\bin\Debug\net8.0\API_ManytoMany.Domain.pdb
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\API_ManytoMany.Application.csproj.AssemblyReference.cache
+C:\Users\bimmy\source\repos\API_ManytoMany\API_ManytoMany.Application\obj\Debug\net8.0\API_Many.2832C7B7.Up2Date
